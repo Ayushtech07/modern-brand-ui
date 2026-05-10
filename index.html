@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reload Design Clone</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body{
+      background:#efeded;
+      overflow-x:hidden;
+      color:#3b0006;
+    }
+
+    .main{
+      width:100%;
+      min-height:100vh;
+      position:relative;
+      padding:40px 60px;
+    }
+
+    /* TOP LEFT STAR */
+
+    .star{
+      position:absolute;
+      top:35px;
+      left:20px;
+      font-size:70px;
+      color:#d10000;
+      font-weight:700;
+      line-height:1;
+    }
+
+    /* RIGHT SMALL TEXT */
+
+    .small-text{
+      position:absolute;
+      top:45px;
+      right:40px;
+      text-align:right;
+      font-size:11px;
+      line-height:14px;
+      font-weight:600;
+      color:#5d4d4d;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      width:100%;
+      display:flex;
+      justify-content:center;
+    }
+
+    .hero-content{
+      width:75%;
+      position:relative;
+    }
+
+    .hero-content h1{
+      font-size:70px;
+      line-height:72px;
+      font-weight:700;
+      color:#4d0007;
+      text-transform:uppercase;
+      letter-spacing:-3px;
+    }
+
+    .light{
+      color:#b9a5a7;
+      font-weight:500;
+    }
+
+    .circle{
+      width:70px;
+      height:70px;
+      border-radius:50%;
+      background:linear-gradient(to right,#1a0000,#ff5c1b);
+      display:inline-block;
+      vertical-align:middle;
+      margin:0 5px;
+    }
+
+    /* DESCRIPTION */
+
+    .desc{
+      width:320px;
+      margin-top:25px;
+      margin-left:140px;
+      font-size:12px;
+      color:#574646;
+      line-height:18px;
+    }
+
+    /* LEFT PROJECT TEXT */
+
+    .projects{
+      position:absolute;
+      left:-140px;
+      top:350px;
+      font-size:18px;
+      line-height:28px;
+      text-transform:uppercase;
+      text-decoration:underline;
+      color:#5c1b22;
+      font-weight:500;
+    }
+
+    /* CARDS */
+
+    .cards{
+      margin-top:35px;
+      display:flex;
+      gap:22px;
+    }
+
+    .card{
+      flex:1;
+      height:290px;
+      border-radius:20px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    .card img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:0.5s;
+    }
+
+    .card:hover img{
+      transform:scale(1.08);
+    }
+
+    /* BOTTOM SECTION */
+
+    .bottom{
+      width:100%;
+      margin-top:120px;
+      display:flex;
+      justify-content:center;
+      text-align:center;
+    }
+
+    .bottom-content{
+      width:70%;
+    }
+
+    .bottom-content h2{
+      font-size:68px;
+      line-height:70px;
+      text-transform:uppercase;
+      letter-spacing:-3px;
+      color:#4d0007;
+    }
+
+    .bottom-content p{
+      width:500px;
+      margin:20px auto 0;
+      font-size:12px;
+      line-height:18px;
+      color:#5f5050;
+    }
+
+    @media(max-width:1100px){
+
+      .hero-content{
+        width:100%;
+      }
+
+      .hero-content h1{
+        font-size:52px;
+        line-height:58px;
+      }
+
+      .bottom-content h2{
+        font-size:50px;
+        line-height:55px;
+      }
+
+      .projects{
+        display:none;
+      }
+    }
+
+    @media(max-width:768px){
+
+      .main{
+        padding:30px 20px;
+      }
+
+      .hero-content h1{
+        font-size:38px;
+        line-height:45px;
+        letter-spacing:-1px;
+      }
+
+      .circle{
+        width:45px;
+        height:45px;
+      }
+
+      .cards{
+        flex-direction:column;
+      }
+
+      .card{
+        height:350px;
+      }
+
+      .desc{
+        margin-left:0;
+        width:100%;
+      }
+
+      .bottom-content{
+        width:100%;
+      }
+
+      .bottom-content h2{
+        font-size:38px;
+        line-height:45px;
+      }
+
+      .bottom-content p{
+        width:100%;
+      }
+
+      .small-text{
+        right:20px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="main">
+
+    <!-- STAR -->
+    <div class="star">*</div>
+
+    <!-- SMALL RIGHT TEXT -->
+    <div class="small-text">
+      SHAPE <br>
+      THE FUTURE
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <h1>
+          RELOAD DESIGNS MAKE <br>
+          BRAND SYSTEMS
+          <span class="circle"></span>
+          THAT <br>
+          <span class="light">REDEFINE MODERN</span> <br>
+          VISUAL CULTURE
+        </h1>
+
+        <!-- LEFT PROJECT -->
+        <div class="projects">
+          OUR <br>
+          LATEST <br>
+          PROJECTS
+        </div>
+
+        <!-- DESCRIPTION -->
+        <div class="desc">
+          Reload builds brands that cut through noise,
+          challenge clichés, and actually sell. We combine
+          identity, strategy, and story — all in one.
+          Since our launch, we've partnered with
+        </div>
+
+        <!-- CARDS -->
+        <div class="cards">
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=900&auto=format&fit=crop" alt="">
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=900&auto=format&fit=crop" alt="">
+          </div>
+
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=900&auto=format&fit=crop" alt="">
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- BOTTOM SECTION -->
+
+    <section class="bottom">
+
+      <div class="bottom-content">
+
+        <h2>
+          EVERYTHING
+          <span class="light">YOUR</span><br>
+          <span class="light">BRAND</span>
+          NEEDS TO GROW
+        </h2>
+
+        <p>
+          Reload offers strategic branding, visual identity,
+          and creative direction — built to cut through noise
+          and deliver results. From storytelling to execution,
+          we design systems that grow with your business.
+        </p>
+
+      </div>
+
+    </section>
+
+  </div>
+
+</body>
+</html>
